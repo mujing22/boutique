@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaStyle | Détails Produit</title>
+    <link rel="stylesheet" href="./dist/output.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Masquer la scrollbar pour les suggestions horizontales */
+        .scrollbar-none::-webkit-scrollbar { display: none; }
+        .scrollbar-none { -ms-overflow-style: none; scroll-width: none; }
+    </style>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased flex flex-col min-h-screen relative overflow-x-hidden">
+
+    <nav class="sticky top-0 z-40 bg-white/90 backdrop-blur-md shadow-sm border-b border-slate-100 h-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-full flex justify-between items-center">
+            <div class="flex-shrink-0 flex items-center">
+                <a href="index.html" class="text-2xl font-black tracking-wider text-indigo-600">NOVA<span class="text-slate-900">STYLE</span></a>
+            </div>
+            
+            <div class="hidden md:flex space-x-8 font-medium text-sm tracking-wide items-center h-full">
+                <a href="shop.html" class="text-slate-600 hover:text-indigo-600 transition-colors">Boutique</a>
+                <a href="hommes.html" class="text-slate-600 hover:text-indigo-600 transition-colors">Hommes</a>
+                <a href="femmes.html" class="text-slate-600 hover:text-indigo-600 transition-colors">Femmes</a>
+                <a href="enfants.html" class="text-slate-600 hover:text-indigo-600 transition-colors">Enfants</a>
+            </div>
+
+            <div class="flex items-center space-x-4">
+                <a href="shop.html" class="text-slate-400 hover:text-slate-900 transition-colors text-sm font-medium flex items-center gap-1">
+                    <i class="fa-solid fa-arrow-left text-xs"></i> Retour
+                </a>
+                <button class="relative p-2 text-slate-600 hover:text-indigo-600 transition-colors">
+                    <i class="fa-solid fa-bag-shopping text-xl"></i>
+                    <span class="absolute top-0 right-0 inline-flex items-center justify-center w-4 h-4 text-[10px] font-black text-white bg-indigo-600 rounded-full">1</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 w-full">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-start">
+            
+            <div class="lg:col-span-5 space-y-6">
+                <div class="bg-slate-50 rounded-2xl overflow-hidden relative pt-[80%] border border-slate-100">
+                    <img id="main-product-img" src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=80" alt="Produit principal" class="absolute inset-0 w-full h-96 object-cover transition-all duration-300">
+                </div>
+                
+                <div class="grid grid-cols-4 gap-4">
+                    <button onclick="changeImage(this.src)" class="bg-slate-50 border-2 border-indigo-600 rounded-xl overflow-hidden pt-[100%] relative focus:outline-none thumb-btn">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=200&q=80" class="absolute inset-0 w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=800&q=80')" class="bg-slate-50 border border-transparent hover:border-slate-300 rounded-xl overflow-hidden pt-[100%] relative focus:outline-none thumb-btn">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=200&q=80" class="absolute inset-0 w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=800&q=80')" class="bg-slate-50 border border-transparent hover:border-slate-300 rounded-xl overflow-hidden pt-[100%] relative focus:outline-none thumb-btn">
+                        <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=200&q=80" class="absolute inset-0 w-full h-full object-cover">
+                    </button>
+                    <button onclick="changeImage('https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=800&q=80')" class="bg-slate-50 border border-transparent hover:border-slate-300 rounded-xl overflow-hidden pt-[100%] relative focus:outline-none thumb-btn">
+                        <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=200&q=80" class="absolute inset-0 w-full h-full object-cover">
+                    </button>
+                </div>
+            </div>
+
+            <div class="lg:col-span-5 space-y-6 lg:sticky lg:top-24">
+                <div>
+                    <span class="text-xs font-black text-indigo-600 uppercase tracking-widest bg-indigo-50 px-2.5 py-1 rounded-md">Top Ventes</span>
+                    <h1 class="text-3xl font-black text-slate-900 uppercase tracking-tight mt-3">Nova AlphaFly Air</h1>
+                    <p class="text-xs text-slate-400 font-medium mt-1">Collection Performance Urbaine & Streetwear</p>
+                    <div class="mt-4 text-2xl font-black text-slate-900">185.00 $</div>
+                </div>
+
+                <hr class="border-slate-100">
+
+                <div>
+                    <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wide text-slate-500 mb-3">
+                        <span>Sélectionner la taille</span>
+                        <a href="#" class="text-slate-400 hover:text-slate-900 underline font-medium normal-case">Guide des tailles</a>
+                    </div>
+                    
+                    <div class="grid grid-cols-4 gap-2">
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">39</button>
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">40</button>
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">41</button>
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-900 bg-slate-900 text-white text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">42</button>
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">43</button>
+                        <button onclick="selectSize(this)" class="size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none">44</button>
+                        <button class="border border-slate-100 text-slate-300 text-xs font-bold py-3 rounded-xl cursor-not-allowed bg-slate-50 line-through">45</button>
+                    </div>
+                </div>
+
+                <div class="space-y-3 pt-2">
+                    <button class="w-full bg-slate-900 hover:bg-indigo-600 text-white font-bold text-xs uppercase tracking-wider py-4 rounded-xl transition-all shadow-sm flex items-center justify-center gap-2 active:scale-98">
+                        Ajouter au Panier
+                        <i class="fa-solid fa-bag-shopping text-[11px]"></i>
+                    </button>
+                    <button class="w-full bg-white border border-slate-200 hover:border-slate-900 text-slate-800 font-bold text-xs uppercase tracking-wider py-4 rounded-xl transition-all flex items-center justify-center gap-2 active:scale-98">
+                        Ajouter aux Favoris
+                        <i class="fa-regular fa-heart text-[11px]"></i>
+                    </button>
+                </div>
+
+                <p class="text-xs text-slate-500 leading-relaxed font-light">
+                    Conçue pour franchir les obstacles du quotidien et de la course urbaine, la <strong class="font-medium text-slate-800">Nova AlphaFly Air</strong> associe une maille respirante ultra-légère à une semelle réactive à retour d'énergie. Une silhouette agressive et épurée signée pour la saison 2026.
+                </p>
+
+                <div class="border-t border-slate-100 pt-2 text-xs">
+                    <details class="group py-3 border-b border-slate-100 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold uppercase tracking-wide text-slate-700 list-none">
+                            <span>Livraison & Retours Gratuits</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <p class="mt-2 text-slate-400 font-light leading-relaxed pl-1">
+                            Livraison standard offerte pour toute commande supérieure à 90 $. Retours possibles et entièrement gratuits sous 30 jours, sans justification requise.
+                        </p>
+                    </details>
+                    
+                    <details class="group py-3 border-b border-slate-100 cursor-pointer">
+                        <summary class="flex justify-between items-center font-bold uppercase tracking-wide text-slate-700 list-none">
+                            <span>Caractéristiques Techniques</span>
+                            <i class="fa-solid fa-chevron-down text-[10px] group-open:rotate-180 transition-transform"></i>
+                        </summary>
+                        <ul class="mt-2 text-slate-400 font-light space-y-1 pl-4 list-disc">
+                            <li>Empeigne en mesh technique thermorégulateur.</li>
+                            <li>Semelle intermédiaire avec capsule d'amorti réactif.</li>
+                            <li>Poids plume : seulement 210g (pointure 42).</li>
+                        </ul>
+                    </details>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <section class="bg-slate-50 border-t border-slate-100 py-16 w-full">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-base font-black text-slate-900 uppercase tracking-tight mb-8">Vous pourriez aussi aimer</h2>
+            
+            <div class="flex gap-6 overflow-x-auto pb-4 scrollbar-none snap-x snap-mandatory scroll-smooth">
+                
+                <div class="w-60 sm:w-64 flex-shrink-0 snap-start bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm group">
+                    <div class="relative pt-[115%] overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?auto=format&fit=crop&w=400&q=80" class="absolute inset-0 w-full h-full object-cover group-hover:scale-104 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-start gap-2">
+                        <div>
+                            <h3 class="font-bold text-xs text-slate-900 tracking-tight line-clamp-1">Retro Court Low White</h3>
+                            <p class="text-[10px] text-slate-400 font-light mt-0.5">Chaussures</p>
+                        </div>
+                        <span class="font-black text-xs text-slate-900">110.00 $</span>
+                    </div>
+                </div>
+
+                <div class="w-60 sm:w-64 flex-shrink-0 snap-start bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm group">
+                    <div class="relative pt-[115%] overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1520639888713-7851133b1ed0?auto=format&fit=crop&w=400&q=80" class="absolute inset-0 w-full h-full object-cover group-hover:scale-104 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-start gap-2">
+                        <div>
+                            <h3 class="font-bold text-xs text-slate-900 tracking-tight line-clamp-1">Terrain All-Track</h3>
+                            <p class="text-[10px] text-slate-400 font-light mt-0.5">Chaussures</p>
+                        </div>
+                        <span class="font-black text-xs text-slate-900">165.00 $</span>
+                    </div>
+                </div>
+
+                <div class="w-60 sm:w-64 flex-shrink-0 snap-start bg-white rounded-xl overflow-hidden border border-slate-100 shadow-sm group">
+                    <div class="relative pt-[115%] overflow-hidden bg-slate-100">
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&w=400&q=80" class="absolute inset-0 w-full h-full object-cover group-hover:scale-104 transition-transform duration-500">
+                    </div>
+                    <div class="p-4 flex justify-between items-start gap-2">
+                        <div>
+                            <h3 class="font-bold text-xs text-slate-900 tracking-tight line-clamp-1">Cargo Nike-Style Tech</h3>
+                            <p class="text-[10px] text-slate-400 font-light mt-0.5">Pantalons</p>
+                        </div>
+                        <span class="font-black text-xs text-slate-900">75.00 $</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-slate-900 text-slate-500 py-6 text-center text-xs mt-auto">
+        <p>&copy; 2026 NovaStyle. Développé par l'agence ORION.</p>
+    </footer>
+
+    <script>
+        // Changer de visuel principal au clic sur une miniature
+        function changeImage(newSrc) {
+            const mainImg = document.getElementById("main-product-img");
+            if(mainImg) {
+                mainImg.src = newSrc;
+            }
+        }
+
+        // Gérer le changement graphique d'état de sélection de taille
+        function selectSize(btnElement) {
+            // Désélectionner tous les boutons
+            document.querySelectorAll('.size-btn').forEach(btn => {
+                btn.className = "size-btn border border-slate-200 hover:border-slate-900 text-xs font-bold py-3 rounded-xl transition-all focus:outline-none";
+            });
+            // Activer le bouton cliqué
+            btnElement.className = "size-btn border border-slate-900 bg-slate-900 text-white text-xs font-bold py-3 rounded-xl transition-all focus:outline-none";
+        }
+    </script>
+</body>
+</html>
